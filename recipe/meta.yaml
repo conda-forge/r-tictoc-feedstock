@@ -3,7 +3,7 @@
 
 package:
   name: r-tictoc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8fcdb7c9a1e4b4817bcab654effd64dea6ec749a7901d4060d5b5c625fc88833
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
